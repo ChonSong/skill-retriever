@@ -1,0 +1,10 @@
+# gitleaks config for skill-retriever
+[allowlist]
+description = "Allow known test/non-secret values"
+regexes = [
+    "(?i)^test(-|_|$)",
+]
+paths = [
+    "(?i)tests/",
+    "(?i)data/",
+]
