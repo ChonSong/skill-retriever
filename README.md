@@ -1,3 +1,5 @@
+
+
 <p align="center">
   <img src="logo.png" alt="Skill Retriever" height="130">
 </p>
@@ -88,7 +90,7 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for the full 3-path pipeline, plugin wiri
 
 - Hermes Agent v0.18+
 - Python 3.10+
-- ~50MB for flat index
+- ~50KB for flat index
 - OpenAI-compatible LLM endpoint (LongCat, OpenAI, etc.)
 
 ## Configuration
